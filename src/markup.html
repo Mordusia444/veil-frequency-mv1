@@ -1,0 +1,67 @@
+<div id="app" data-stage="gate">
+  <div class="stage" id="stage" aria-hidden="true">
+    <canvas id="glCanvas"></canvas>
+    <canvas id="envCanvas"></canvas>
+    <canvas id="fxCanvas"></canvas>
+    <div class="stage-grade"></div>
+    <div class="stage-frame"><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <section id="gate" aria-label="VEIL FREQUENCY — enter the film">
+    <div class="gate-shade"></div>
+    <div class="gate-top">
+      <span class="gate-code">V-124</span>
+      <span>ロンドン / LONDON</span>
+      <span>RAIN · 03:00</span>
+      <span>124 BPM</span>
+      <span class="gate-rec"><i></i> REC</span>
+    </div>
+
+    <div class="gate-copy">
+      <div class="gate-kicker"><i></i>180-SECOND IMMERSIVE CYBER ANIME MUSIC FILM<i></i></div>
+      <h1 class="gate-title"><span>VEIL</span><span>FREQUENCY</span></h1>
+      <div class="gate-sub"><b>电子频率</b><em>点阵 · 电光之间 · 未视之光</em></div>
+      <p class="gate-lede">A city folded through a signal. One girl between the rain and the frequency.</p>
+      <div class="gate-tags"><span>LONDON UNDER</span><span>雨夜 / 霓虹 / 静电极</span><span>NO PLAYER — JUST FILM</span></div>
+    </div>
+
+    <div class="gate-vertical" aria-hidden="true">
+      <span class="gv-big">ヴェイル</span>
+      <span class="gv-rule"></span>
+      <span class="gv-small">フリークエンシー</span>
+      <span class="gv-cn">未视之光</span>
+    </div>
+
+    <div class="gate-enter">
+      <button id="rainGate" class="rain-gate" aria-label="点击雨滴环，开始 180 秒沉浸式音乐影像">
+        <span class="ring-rotor" aria-hidden="true"></span>
+        <span class="ring-drops" id="ringDrops" aria-hidden="true"></span>
+        <span class="ring-mid"><span class="ring-glyph">雨</span><span class="ring-word">ENTER</span></span>
+        <span class="ring-pulse" aria-hidden="true"></span>
+      </button>
+      <div class="gate-cta"><b>CLICK THE RAIN RING TO BEGIN</b><span>雨滴をタップして開始 · 点击雨滴环进入</span></div>
+    </div>
+
+    <div class="gate-stamp" aria-hidden="true">雨<br>夜<br>現<br>象</div>
+    <div class="gate-foot">
+      <span>HEADPHONES ON · 音声 ON · <kbd>F</kbd> 全屏 · <kbd>M</kbd> 静音</span>
+      <span>VEIL FREQUENCY / ヴェイル・フリークエンシー / 03:00</span>
+    </div>
+    <div class="gate-enter-mark" aria-hidden="true"><span>雨</span><span>ECHO</span><span>03:00</span></div>
+  </section>
+
+  <section id="endScreen" aria-label="Replay">
+    <button id="replayGate" class="rain-gate small" aria-label="再演：重新播放 180 秒影像">
+      <span class="ring-rotor" aria-hidden="true"></span>
+      <span class="ring-drops" id="endDrops" aria-hidden="true"></span>
+      <span class="ring-mid"><span class="ring-glyph">再</span><span class="ring-word">REPLAY</span></span>
+      <span class="ring-pulse" aria-hidden="true"></span>
+    </button>
+    <div class="end-cta"><b>REPLAY / 再演</b><span>点击雨环或按 <kbd>R</kbd> · 再看一次</span></div>
+  </section>
+
+  <div id="toast" role="status" aria-live="polite"><i></i><span id="toastText"></span></div>
+</div>
+
+<img id="coverSource" alt="" hidden src="__COVER__">
+<script id="embeddedAudio" type="application/octet-stream">__AUDIO__</script>
